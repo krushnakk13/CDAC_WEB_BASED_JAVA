@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: Spring.Rest.Project
+
+server:
+  port: 9000
